@@ -29,6 +29,9 @@ ring = { workspace = true }
 tokio = ["dep:tokio", "if-watch/tokio", "quinn/runtime-tokio"]
 async-std = ["dep:async-std", "if-watch/smol", "quinn/runtime-async-std"]
 
+# https://github.com/shadow/shadow
+shadow = ["quinn/shadow"]
+
 # Passing arguments to the docsrs builder in order to properly document cfg's.
 # More information: https://docs.rs/about/builds#cross-compiling
 [package.metadata.docs.rs]
